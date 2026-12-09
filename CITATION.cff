@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you refer to this work, please cite it as below."
+title: "Fit is Not Invariance: Backtested Fit, Rationality, and Regime Change — a Methodological Critique of Calibration-first Modelling"
+type: software
+authors:
+  - family-names: "Inman-Altass"
+    given-names: "Samuel"
+    orcid: "https://orcid.org/0009-0001-2746-1363"
+repository-code: "https://github.com/SamuelInman-Altass/Fit-is-Not-Invariance"
+preferred-citation:
+  type: unpublished
+  title: "Fit is Not Invariance: Backtested Fit, Rationality, and Regime Change — a Methodological Critique of Calibration-first Modelling"
+  authors:
+    - family-names: "Inman-Altass"
+      given-names: "Samuel"
+      orcid: "https://orcid.org/0009-0001-2746-1363"
+  year: 2026
+  notes: "Working paper"
+  url: "https://drive.google.com/file/d/1f9XJbCzgflBXDC97EK4tym7XOtmx796u/view"
